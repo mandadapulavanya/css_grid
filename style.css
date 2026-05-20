@@ -1,0 +1,40 @@
+.container{
+    border: 5px solid;
+    display: grid;
+    gap:10px;
+    grid-template-columns: repeat(3,300px);
+    grid-template-rows: repeat(4,100px);
+    margin-left: 250px;
+    width: 920px;
+    margin-top: 100px;
+}
+.container>div{
+    background-color: green;
+    padding: 10px;
+     display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.header{
+    align-content: center;
+    grid-column: 1/4;
+}
+.one{
+    align-content: center;
+    grid-column: 2/4;
+}
+.two{
+    align-content: center;
+    grid-column: 2/3;
+}
+.footer{
+    align-content: center;
+    grid-column: 1/4;
+}
+.side{
+    align-content: center;
+    grid-row: 2/4;
+}
+.three{
+    align-content: center;
+}
